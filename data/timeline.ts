@@ -45,9 +45,22 @@ export const currentFocus: CurrentFocus = {
 
 export const timelineItems: TimelineItem[] = [
   {
-    id: '2026-amazon-lab126',
+    id: '2026-sane-presentation',
     date: '2026',
     order: 0,
+    category: 'Research',
+    title: 'Poster Presentation at SANE 2026 — MIT',
+    description:
+      'Presented "One Model, Many Sensor Sets," our research on body-conducted speech enhancement and evaluation across sensor subsets, at MIT in Cambridge on October 30, 2026.',
+    link: {
+      label: 'View SANE 2026 Program',
+      href: 'https://www.saneworkshop.org/sane2026/',
+    },
+  },
+  {
+    id: '2026-amazon-lab126',
+    date: '2026',
+    order: 1,
     category: 'Career',
     title: 'AI R&D — Amazon Lab126',
     description:
@@ -61,7 +74,7 @@ export const timelineItems: TimelineItem[] = [
   {
     id: '2026-upe',
     date: '2026',
-    order: 1,
+    order: 2,
     category: 'Milestone',
     title: 'Joined Upsilon Pi Epsilon (International Computing Honor Society)',
     description:
@@ -70,7 +83,7 @@ export const timelineItems: TimelineItem[] = [
   {
     id: '2026-pocketqube-mission-work',
     date: '2026',
-    order: 3,
+    order: 4,
     category: 'Aerospace',
     title: 'Expanded PocketQube Mission Engineering Work',
     description:
@@ -79,7 +92,7 @@ export const timelineItems: TimelineItem[] = [
   {
     id: '2026-ai-research-assistant',
     date: '2026',
-    order: 4,
+    order: 5,
     category: 'Career',
     title: 'AI Research Assistant',
     description:
