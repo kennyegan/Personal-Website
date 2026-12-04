@@ -3,6 +3,12 @@ export const saneProgram = 'https://www.saneworkshop.org/sane2026/';
 
 export const selectedResearch = [
   {
+    title: 'Interactive Agent Research at Amazon Lab126',
+    credit: 'Kenneth Egan · Research contract',
+    status: 'Proprietary research · May 2026–present',
+    description: 'I design and evaluate an interactive agent prototype to study how it interprets requests and when it asks users for clarification. The work was presented at Amazon’s internal 2026 Edge Tech Summit. The prototype, evaluations, and written results remain internal.',
+  },
+  {
     title: speechTitle,
     credit: 'Kenneth Egan, Abia Hasan, and Mehmet Ergezer',
     status: 'Poster AM-34 · SANE 2026 · MIT · October 30, 2026',

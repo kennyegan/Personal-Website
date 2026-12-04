@@ -27,7 +27,7 @@ export const personalInfo = {
   },
   
   // Professional Profile
-  tagline: "I study how AI agents can follow a person’s instructions as a task changes.",
+  tagline: "I build interactive AI systems and study how people use them.",
   elevator_pitch: "I build interactive agents and design experiments to understand when they should act, verify an outcome, or ask for help.",
   
   // Current Status
