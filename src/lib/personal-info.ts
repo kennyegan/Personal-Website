@@ -3,13 +3,13 @@
 // ================================
 
 const siteUrl = 'https://kennethegan.com';
-const resumeUrl: string | null = null;
+const resumeUrl = 'https://drive.google.com/file/d/1pGLHauoVGJrahGztPXxzcUM9m7fcawCK/view';
 
 export const personalInfo = {
   // Basic Information
   name: "Kenneth Egan",
   title: "AI Researcher & Engineer",
-  bio: "AI R&D at Amazon Lab126, working across machine learning, embedded intelligence, and large-scale technical infrastructure.",
+  bio: "Kenneth Egan studies how interactive AI agents interpret instructions, respond to corrections, and check whether their actions worked.",
   location: "United States",
   siteUrl,
   
@@ -27,8 +27,8 @@ export const personalInfo = {
   },
   
   // Professional Profile
-  tagline: "Building the infrastructure layer for the next decade of AI.",
-  elevator_pitch: "AI Researcher and Engineer working across machine learning, embedded intelligence, and large-scale technical infrastructure.",
+  tagline: "I study how AI agents can follow a person’s instructions as a task changes.",
+  elevator_pitch: "I build interactive agents and design experiments to understand when they should act, verify an outcome, or ask for help.",
   
   // Current Status
   availability: {
@@ -81,7 +81,7 @@ export const personalInfo = {
   // Resume Information
   resume: {
     url: resumeUrl,
-    last_updated: "December 2024"
+    last_updated: "December 2026"
   },
 
   // Frontend feature flags
@@ -104,35 +104,34 @@ export interface ExperienceItem {
 
 export const experience: ExperienceItem[] = [
   {
-    title: 'AI R&D',
+    title: 'Agentic AI Research & Development',
     company: 'Amazon Lab126 (Contract)',
     location: 'United States',
     duration: 'May 2026 - Present',
     description:
-      'Working in AI R&D at Amazon Lab126, focusing on embedded AI and multimodal systems research. Specific project details are currently under development and will be updated upon completion.',
+      'I lead the design and evaluation of an interactive agent prototype. I run experiments on how it interprets requests and follows up with users, then use the failures to guide changes to the system. The work was presented at Amazon’s internal 2026 Edge Tech Summit.',
     achievements: [
-      'Conducting embedded AI research',
-      'Working on multimodal systems and AI applications'
+      'Designed and built a modular agent prototype',
+      'Designed evaluations of how the agent interprets requests and follows up with users'
     ],
     skills: [
       'Machine Learning',
-      'Embedded AI',
-      'Multimodal Systems',
-      'Research & Development'
+      'Human-Agent Interaction',
+      'Agent Evaluation',
+      'Experimental Design'
     ]
   },
   {
     title: 'AI Research Assistant',
-    company: 'Machine Learning Systems Research',
+    company: 'Wentworth Institute of Technology',
     location: 'United States',
     duration: 'Jan 2026 - May 2026',
     description:
-      'Working as an AI Research Assistant focused on machine learning systems for speech and biosignal understanding. This work involves designing model architectures, building training pipelines, and evaluating models in challenging sensing environments. Current research includes work on state-space models for speech enhancement and alignment research involving language model behavior.',
+      'With Abia Hasan and my adviser, Dr. Mehmet Ergezer, I developed a model for body-conducted speech enhancement. I evaluated all 31 nonempty subsets of five sensors. Adding a sensor increased word error rate in 74 of 225 comparisons on clean speech.',
     achievements: [
       'Designed and evaluated model architectures for challenging sensing environments',
       'Built training pipelines for speech and biosignal machine learning systems',
-      'Worked on state-space model research for speech enhancement',
-      'Contributed to ongoing alignment-related research involving language model behavior'
+      'Evaluated sensor subsets for body-conducted speech enhancement'
     ],
     skills: [
       'Machine Learning',
@@ -143,10 +142,10 @@ export const experience: ExperienceItem[] = [
     ]
   },
   {
-    title: 'Software Engineer Intern (Machine Learning Focus)',
+    title: 'Machine Learning Engineer Intern',
     company: 'Capital Technology Group',
     location: 'United States',
-    duration: 'Jun 2025 - Aug 2025',
+    duration: 'May 2025 - Aug 2025',
     description:
       'Worked on machine learning systems analyzing large financial and government datasets. Designed data pipelines and models used for anomaly detection, predictive analytics, and trade surveillance across complex regulatory environments.',
     achievements: [
@@ -169,7 +168,7 @@ export const experience: ExperienceItem[] = [
     location: 'United States',
     duration: 'Aug 2024 - Dec 2025',
     description:
-      'Tutor students in computer science and mathematics, helping them build strong foundations in programming, algorithms, and quantitative problem solving. Focused on helping students develop technical intuition and structured problem-solving skills.',
+      'Tutored undergraduates in computer science and mathematics, including programming, algorithms, calculus, discrete mathematics, and statistics.',
     achievements: [
       'Helped students strengthen programming fundamentals',
       'Supported algorithmic and quantitative problem-solving development',
@@ -190,7 +189,7 @@ export const experience: ExperienceItem[] = [
     location: 'United States',
     duration: 'Aug 2024 - Dec 2025',
     description:
-      'Provide technical support and infrastructure assistance across campus computing systems. Responsibilities include troubleshooting hardware and software systems, supporting engineering-focused computing environments, and assisting with IT infrastructure operations.',
+      'Provided technical support for campus computing systems and troubleshot hardware and software issues.',
     achievements: [
       'Supported campus computing systems and infrastructure',
       'Troubleshot hardware and software issues across user environments',
@@ -234,13 +233,13 @@ export const education = [
     degree: 'Bachelor of Science in Computer Science',
     school: 'Wentworth Institute of Technology',
     location: 'United States',
-    duration: '2023 - 2026',
-    gpa: '3.9+',
+    duration: '2023 - December 2026 (expected)',
+    gpa: '3.98/4.00',
     focus: 'Minors in Applied Mathematics and Data Science',
     achievements: [
       'Joined Upsilon Pi Epsilon (International Computing Honor Society)',
       'Massachusetts Police Association Scholarship Recipient',
-      'Contributing to Wentworth PocketQube satellite mission embedded systems',
+      'Developed embedded software for the Wentworth PocketQube team from November 2024 to December 2025',
       'CS & Mathematics Tutor at Success Studio'
     ]
   }

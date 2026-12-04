@@ -3,8 +3,7 @@ import { personalInfo } from '@/lib/personal-info';
 import { inter } from '@/lib/fonts';
 import '@/styles/globals.css';
 
-const description =
-  'AI researcher and engineer building research-driven AI systems, software platforms, and ambitious technical experiments.';
+const description = personalInfo.bio;
 
 export const metadata: Metadata = {
   metadataBase: new URL(personalInfo.siteUrl),
@@ -18,10 +17,10 @@ export const metadata: Metadata = {
     'Engineer',
     'Machine Learning',
     'Artificial Intelligence',
-    'Full Stack Developer',
-    'Python',
-    'TypeScript',
-    'Next.js',
+    'Human-Agent Interaction',
+    'Agent Evaluation',
+    'Decision-Making Under Uncertainty',
+    'Speech Enhancement',
   ],
   authors: [{ name: personalInfo.name }],
   creator: personalInfo.name,
@@ -39,20 +38,11 @@ export const metadata: Metadata = {
     title: `${personalInfo.name} - ${personalInfo.title}`,
     description,
     siteName: personalInfo.name,
-    images: [
-      {
-        url: '/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: `${personalInfo.name} - ${personalInfo.title}`,
-      },
-    ],
   },
   twitter: {
-    card: 'summary_large_image',
+    card: 'summary',
     title: `${personalInfo.name} - ${personalInfo.title}`,
     description,
-    images: ['/og-image.png'],
   },
   robots: {
     index: true,

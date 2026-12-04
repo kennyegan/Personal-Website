@@ -696,10 +696,6 @@ video {
   margin-bottom: 2rem;
 }
 
-.ml-auto {
-  margin-left: auto;
-}
-
 .mt-1 {
   margin-top: 0.25rem;
 }
@@ -898,6 +894,10 @@ video {
   scroll-margin-top: 4rem;
 }
 
+.scroll-mt-24 {
+  scroll-margin-top: 6rem;
+}
+
 .list-none {
   list-style-type: none;
 }
@@ -962,6 +962,12 @@ video {
   margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));
 }
 
+.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse));
+}
+
 .overflow-hidden {
   overflow: hidden;
 }
@@ -988,6 +994,10 @@ video {
 
 .border {
   border-width: 1px;
+}
+
+.border-l {
+  border-left-width: 1px;
 }
 
 .border-t {
@@ -1030,16 +1040,8 @@ video {
   border-color: rgb(var(--color-accent-cyan) / 0.18);
 }
 
-.border-accent-indigo\/20 {
-  border-color: rgb(var(--color-accent-indigo) / 0.2);
-}
-
 .border-accent-indigo\/40 {
   border-color: rgb(var(--color-accent-indigo) / 0.4);
-}
-
-.border-accent-sky\/30 {
-  border-color: rgb(var(--color-accent-sky) / 0.3);
 }
 
 .border-accent-sky\/35 {
@@ -1334,12 +1336,16 @@ video {
   padding-bottom: 4rem;
 }
 
-.pb-5 {
-  padding-bottom: 1.25rem;
+.pb-2 {
+  padding-bottom: 0.5rem;
 }
 
 .pb-6 {
   padding-bottom: 1.5rem;
+}
+
+.pl-5 {
+  padding-left: 1.25rem;
 }
 
 .pl-8 {
@@ -1560,16 +1566,8 @@ video {
   color: rgb(var(--color-text-secondary) / var(--tw-text-opacity, 1));
 }
 
-.text-text-secondary\/60 {
-  color: rgb(var(--color-text-secondary) / 0.6);
-}
-
 .text-text-secondary\/70 {
   color: rgb(var(--color-text-secondary) / 0.7);
-}
-
-.text-text-secondary\/\[0\.85\] {
-  color: rgb(var(--color-text-secondary) / 0.85);
 }
 
 .text-text-secondary\/\[0\.88\] {
@@ -2059,6 +2057,10 @@ body {
   color: rgb(var(--color-text-primary) / var(--tw-text-opacity, 1));
 }
 
+.hover\:underline:hover {
+  text-decoration-line: underline;
+}
+
 .hover\:after\:w-full:hover::after {
   content: var(--tw-content);
   width: 100%;
@@ -2189,6 +2191,10 @@ body {
 
   .lg\:flex {
     display: flex;
+  }
+
+  .lg\:hidden {
+    display: none;
   }
 
   .lg\:max-h-screen {

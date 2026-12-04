@@ -19,22 +19,13 @@ export default function AboutSection() {
         <div className="rounded-[32px] border border-border/75 bg-surface/48 px-6 py-7 shadow-[0_26px_72px_rgba(2,8,23,0.2)] backdrop-blur-md sm:px-8">
           <div className="space-y-5 text-base leading-7 text-text-secondary">
             <p className="text-[1.05rem] leading-8 text-text-primary/92">
-              I’m an AI researcher and engineer working across machine learning, embedded intelligence, and large-scale technical infrastructure.
+              When someone tells an agent “that didn’t work,” did it misunderstand what they wanted, or did it understand the request and fail to carry it out?
             </p>
             <p>
-              My work spans the full stack of modern AI systems, from embedded and hardware-integrated environments to multimodal learning, model architecture, and production ML infrastructure. I focus on building systems that are technically rigorous while remaining practical and deployable in real-world environments.
+              I began building agents independently in 2023 as a computer science undergraduate at Wentworth Institute of Technology. In May 2026, I continued that work under a research contract with <span className="text-accent-cyan">Amazon Lab126</span>. I lead the design and evaluation of an interactive agent prototype. The prototype, evaluations, and written results from this phase are internal.
             </p>
             <p>
-              I currently work in <span className="text-text-primary">AI R&D</span> at <span className="text-accent-cyan">Amazon Lab126</span>, contributing to embedded AI and multimodal systems research focused on real-world intelligent systems.
-            </p>
-            <p>
-              Previously, I worked as a <span className="text-text-primary">Software Engineering Intern</span> with a machine learning focus at Capital Technology Group, contributing to ML systems operating on large government and financial datasets for anomaly detection, trade surveillance, predictive analytics, and data-driven risk modeling.
-            </p>
-            <p>
-              Outside of formal research, I build independent technical systems spanning embedded platforms, scalable infrastructure, intelligent data pipelines, and applied AI products.
-            </p>
-            <p>
-              Some of the systems I’m currently developing are not public yet. When they are, they’ll appear here.
+              I want to extend this research through independent, public experiments. I’d like to test when an agent should ask the person for clarification, check the outcome of its last action, or continue on its own. I care about how often the task succeeds and how much effort the person spends getting it back on track.
             </p>
           </div>
         </div>

@@ -1,3 +1,5 @@
+import { saneProgram, speechTitle } from '../src/lib/research';
+
 export type TimelineCategory =
   | 'Research'
   | 'Publication'
@@ -35,11 +37,11 @@ export const currentFocus: CurrentFocus = {
   eyebrow: 'NOW',
   title: 'Current Focus',
   summary:
-    'Conducting embedded AI and multimodal systems research through Amazon Lab126 while advancing independent technical initiatives across machine learning, intelligent systems, audio interfaces, and scalable data-driven infrastructure.',
+    'A task can end successfully even if someone has to repeat an instruction or undo an unwanted change. I want to measure those costs and learn which responses make recovery easier.',
   items: [
-    'Embedded AI & Amazon Lab126 R&D',
-    'Multimodal systems and applied ML research',
-    'Private ventures and infrastructure development',
+    'Distinguish unclear intent from a failed action',
+    'Carry corrections forward as a task changes',
+    'Measure repeated instructions, unnecessary questions, and recovery',
   ],
 };
 
@@ -51,10 +53,10 @@ export const timelineItems: TimelineItem[] = [
     category: 'Research',
     title: 'Poster Presentation at SANE 2026 — MIT',
     description:
-      'Presented "One Model, Many Sensor Sets," our research on body-conducted speech enhancement and evaluation across sensor subsets, at MIT in Cambridge on October 30, 2026.',
+      `Presented “${speechTitle}” (poster AM-34) at MIT in Cambridge on October 30, 2026.`,
     link: {
       label: 'View SANE 2026 Program',
-      href: 'https://www.saneworkshop.org/sane2026/',
+      href: saneProgram,
     },
   },
   {
@@ -62,9 +64,9 @@ export const timelineItems: TimelineItem[] = [
     date: '2026',
     order: 1,
     category: 'Career',
-    title: 'AI R&D — Amazon Lab126',
+    title: 'Agentic AI Research & Development — Amazon Lab126 (Contract)',
     description:
-      'Working with Amazon Lab126 to conduct embedded AI and multimodal systems research.',
+      'Continued the agent research I began independently in 2023 under a research contract with Amazon in May 2026.',
     link: {
       label: 'View Experience',
       href: '#experience-0',
@@ -81,22 +83,22 @@ export const timelineItems: TimelineItem[] = [
       'Elected to the international honor society for the computing and information disciplines.',
     },
   {
-    id: '2026-pocketqube-mission-work',
-    date: '2026',
-    order: 4,
+    id: '2025-pocketqube-mission-work',
+    date: '2025',
+    order: 0,
     category: 'Aerospace',
-    title: 'Expanded PocketQube Mission Engineering Work',
+    title: 'Wentworth PocketQube Mission Software',
     description:
-      'Continued development work on embedded systems and mission-level engineering for the Wentworth PocketQube satellite program.',
+      'From November 2024 to December 2025, I implemented the satellite camera interface and onboard image storage and retrieval, and modeled subsystem power budgets.',
     },
   {
     id: '2026-ai-research-assistant',
     date: '2026',
     order: 5,
     category: 'Career',
-    title: 'AI Research Assistant',
+    title: 'AI Research Assistant — Wentworth Institute of Technology',
     description:
-      'Began contributing to machine learning research focused on speech and biosignal understanding.',
+      'Studied body-conducted speech enhancement with Abia Hasan and Dr. Mehmet Ergezer from January to May 2026.',
     link: {
       label: 'View Experience',
       href: '#experience-1',
@@ -107,9 +109,9 @@ export const timelineItems: TimelineItem[] = [
     date: '2025',
     order: 1,
     category: 'Career',
-    title: 'Software Engineer Intern (Machine Learning Focus) — Capital Technology Group',
+    title: 'Machine Learning Engineer Intern — Capital Technology Group',
     description:
-      'Designed and deployed machine learning systems and data pipelines for large government and financial datasets.',
+      'From May to August 2025, I developed machine learning systems for congressional trade analysis, spending anomaly detection, and estimating the impact of academic publications.',
     link: {
       label: 'View Experience',
       href: '#experience-2',
@@ -120,7 +122,7 @@ export const timelineItems: TimelineItem[] = [
     date: '2025',
     order: 2,
     category: 'Research',
-    title: 'Mitigating Sycophancy in Large Language Models (In Progress)',
+    title: 'Began Independent Research on Language Model Sycophancy',
     description:
       'Initiated research into mitigation strategies for sycophantic behavior in modern language models.',
     },

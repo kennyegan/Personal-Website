@@ -7,6 +7,7 @@ import { personalInfo } from '@/lib/personal-info';
 
 const navItems = [
   { id: 'about', label: 'About' },
+  { id: 'research', label: 'Selected Research' },
   { id: 'updates', label: 'Updates' },
   { id: 'experience', label: 'Experience' },
 ];
@@ -93,6 +94,13 @@ export default function LeftPanel({ activeSection }: LeftPanelProps) {
           <p className="mt-6 max-w-xl text-[1.02rem] leading-8 text-text-secondary">
             {personalInfo.tagline}
           </p>
+          <div className="mt-4 flex flex-wrap gap-5 text-sm font-medium text-accent-cyan">
+            <a href={personalInfo.resume.url} className="inline-flex items-center gap-2 hover:underline">
+              <FileText size={16} aria-hidden="true" />
+              Academic CV (PDF)
+            </a>
+            <a href="#research" className="hover:underline lg:hidden">Selected Research</a>
+          </div>
         </MotionLi>
 
         <MotionLi
@@ -168,19 +176,6 @@ export default function LeftPanel({ activeSection }: LeftPanelProps) {
             <Mail size={20} />
           </a>
         </MotionLi>
-        {personalInfo.resume.url && (
-          <MotionLi {...(!prefersReducedMotion && { variants: socialItemVariants })}>
-            <a
-              href={personalInfo.resume.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block text-text-secondary transition-all duration-200 hover:text-accent-cyan hover:scale-110"
-              aria-label="Resume"
-            >
-              <FileText size={20} />
-            </a>
-          </MotionLi>
-        )}
       </MotionUl>
     </div>
   );

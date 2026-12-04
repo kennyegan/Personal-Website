@@ -3,15 +3,15 @@
 import { useEffect, useState } from 'react';
 import LeftPanel from '@/components/LeftPanel';
 import SpaceEnvironment from '@/components/space/SpaceEnvironment';
-import { personalInfo } from '@/lib/personal-info';
 
 import AboutSection from '@/components/sections/AboutSection';
+import ResearchSection from '@/components/sections/ResearchSection';
 import ExperienceSection from '@/components/sections/ExperienceSection';
 import UpdatesSection from '@/components/sections/UpdatesSection';
 import ScrollProgress from '@/components/ScrollProgress';
 import ScrollToTop from '@/components/ScrollToTop';
 
-const sectionIds = ['about', 'updates', 'experience'];
+const sectionIds = ['about', 'research', 'updates', 'experience'];
 
 export default function Home() {
   const [activeSection, setActiveSection] = useState('about');
@@ -87,6 +87,7 @@ export default function Home() {
           >
 
             <AboutSection />
+            <ResearchSection />
             <UpdatesSection />
             <ExperienceSection />
 
