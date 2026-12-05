@@ -211,12 +211,12 @@ export const timelineItems: TimelineItem[] = [
     date: '2022',
     order: 1,
     category: 'Founder',
-    title: 'Founded Strive Technology Group — strivetg.com',
+    title: 'Founded Strive Technology Group',
     description:
-      'Launched an early-stage technical venture focused on software systems and technical infrastructure.',
+      'I started Strive before college. Today it helps service businesses with websites, reporting, and AI-assisted automation, and offers applied AI research and development.',
     link: {
       label: 'Visit site',
-      href: 'https://strivetg.com',
+      href: 'https://www.strivetg.com/',
     },
   },
 ];

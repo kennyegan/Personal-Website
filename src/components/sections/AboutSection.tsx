@@ -19,7 +19,7 @@ export default function AboutSection() {
         <div className="rounded-[32px] border border-border/75 bg-surface/48 px-6 py-7 shadow-[0_26px_72px_rgba(2,8,23,0.2)] backdrop-blur-md sm:px-8">
           <div className="space-y-5 text-base leading-7 text-text-secondary">
             <p className="text-[1.05rem] leading-8 text-text-primary/92">
-              I’m an AI researcher and engineer based in Boston. I’m graduating from Wentworth Institute of Technology in December 2026 with a B.S. in computer science. Outside my research, I run Strive Technology Group, a business I founded before college to build websites and software for small businesses.
+              I’m an AI researcher and engineer based in Boston. I’m graduating from Wentworth Institute of Technology in December 2026 with a B.S. in computer science. Before college, I founded <a href="https://www.strivetg.com/" className="text-accent-cyan hover:underline">Strive Technology Group</a>. We build websites and reporting tools for small and midsize service businesses, help teams automate repetitive work with AI, and develop prototypes to test what AI can reliably do.
             </p>
             <p>
               I currently work full-time in AI R&amp;D at Amazon Lab126 on a research contract, contributing to embedded AI and multimodal systems research. My work includes building and evaluating an interactive AI agent. The prototype and research results are proprietary.

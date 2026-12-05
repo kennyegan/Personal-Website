@@ -210,19 +210,18 @@ export const experience: ExperienceItem[] = [
     location: 'United States',
     duration: 'Jan 2022 - Present',
     description:
-      'Founded Strive Technology Group to build and experiment with software systems, technical infrastructure, and early-stage technology products. The work includes building full-stack applications, designing data systems, and developing machine learning-driven tools. Strive TG serves as the foundation for many independent engineering and research projects I continue to develop.',
+      'I founded Strive to help service businesses improve their websites, bring data from different tools into one dashboard, and automate repetitive tasks. For workflows that use AI, we identify the decisions a person should review. We also build and evaluate AI prototypes, including agents that use software tools, to see where they work reliably and where they fail.',
     achievements: [
-      'Founded and grew an independent technical venture',
-      'Built full-stack applications and supporting infrastructure',
-      'Used the venture as a platform for product and research experimentation',
-      'Continued developing independent systems under the Strive TG umbrella'
+      'Build websites, integrate analytics, and connect business tools',
+      'Design AI-assisted workflows with human review',
+      'Prototype AI systems and evaluate their behavior against a baseline'
     ],
     skills: [
       'Entrepreneurship',
-      'Software Architecture',
-      'Full-Stack Development',
-      'System Design',
-      'Product Development'
+      'Web Development',
+      'Reporting and Analytics',
+      'Workflow Automation',
+      'Applied AI Research'
     ]
   }
 ];
