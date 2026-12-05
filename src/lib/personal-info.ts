@@ -105,14 +105,14 @@ export interface ExperienceItem {
 export const experience: ExperienceItem[] = [
   {
     title: 'Agentic AI Research & Development',
-    company: 'Amazon Lab126 (Contract)',
+    company: 'Amazon (Contract)',
     location: 'United States',
     duration: 'May 2026 - Present',
     description:
-      'I lead the design and evaluation of an interactive agent prototype. I run experiments on how it interprets requests and follows up with users, then use the failures to guide changes to the system. The work was presented at Amazon’s internal 2026 Edge Tech Summit.',
+      'I build and test an interactive agent prototype. I use the results to identify where it misunderstands a request and improve how it follows up with users.',
     achievements: [
-      'Designed and built a modular agent prototype',
-      'Designed evaluations of how the agent interprets requests and follows up with users'
+      'Built a modular agent prototype',
+      'Evaluated how the agent interprets requests and follows up with users'
     ],
     skills: [
       'Machine Learning',

@@ -60,13 +60,13 @@ export const timelineItems: TimelineItem[] = [
     },
   },
   {
-    id: '2026-amazon-lab126',
+    id: '2026-amazon',
     date: '2026',
     order: 1,
     category: 'Career',
-    title: 'Agentic AI Research & Development — Amazon Lab126 (Contract)',
+    title: 'Agentic AI Research & Development — Amazon (Contract)',
     description:
-      'Continued the agent research I began independently in 2023 under a research contract with Amazon in May 2026.',
+      'In May 2026, I began a research contract with Amazon to continue the agent research I started independently in 2023.',
     link: {
       label: 'View Experience',
       href: '#experience-0',
