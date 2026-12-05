@@ -19,13 +19,13 @@ export default function AboutSection() {
         <div className="rounded-[32px] border border-border/75 bg-surface/48 px-6 py-7 shadow-[0_26px_72px_rgba(2,8,23,0.2)] backdrop-blur-md sm:px-8">
           <div className="space-y-5 text-base leading-7 text-text-secondary">
             <p className="text-[1.05rem] leading-8 text-text-primary/92">
-              I’m a researcher and engineer based in Boston. My work spans AI agents, speech technology, and embedded systems.
+              I’m an AI researcher and engineer based in Boston. I’m graduating from Wentworth Institute of Technology in December 2026 with a B.S. in computer science. Outside my research, I run Strive Technology Group, a business I founded before college to build websites and software for small businesses.
             </p>
             <p>
-              While studying computer science at Wentworth Institute of Technology, I investigated how combining signals from body-worn microphones affects speech recognition and wrote camera software for our student satellite team. I also founded Strive Technology Group before college and continue to build websites and software for small businesses.
+              I currently work full-time in AI R&amp;D at Amazon Lab126 on a research contract, contributing to embedded AI and multimodal systems research. My work includes building and evaluating an interactive AI agent. The prototype and research results are proprietary.
             </p>
             <p>
-              The question I keep coming back to is how people can steer an agent over the course of a task. I want to expand this work through public experiments on how agents respond to corrections, recognize when an action has failed, and decide when asking for help is worth the interruption.
+              I want to study how people steer an agent when a task changes. If someone corrects an instruction halfway through, how should that correction shape what the agent does next? I’d like to explore this through public experiments that measure when an agent should check its work, when it should ask for clarification, and how much effort those choices save the person using it.
             </p>
           </div>
         </div>
