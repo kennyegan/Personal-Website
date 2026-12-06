@@ -10,9 +10,9 @@ export const selectedResearch = [
   },
   {
     title: speechTitle,
-    credit: 'Kenneth Egan, Abia Hasan, and Mehmet Ergezer',
+    credit: 'Kenneth Egan et al.',
     status: 'Poster AM-34 · SANE 2026 · MIT · October 30, 2026',
-    description: 'Can one model enhance speech when different microphones are available? We trained a model that takes any nonempty subset of five body-conducted sensors. A related manuscript has been submitted by Kenneth Egan, Mehmet Ergezer, and Abia Hasan.',
+    description: 'Can one model enhance speech when different microphones are available? We trained a model that works with any combination of one to five body-worn sensors. We also submitted a manuscript on this work.',
     link: { href: saneProgram, label: 'View the SANE 2026 program' },
   },
   {

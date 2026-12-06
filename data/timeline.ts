@@ -98,7 +98,7 @@ export const timelineItems: TimelineItem[] = [
     category: 'Career',
     title: 'AI Research Assistant — Wentworth Institute of Technology',
     description:
-      'Studied body-conducted speech enhancement with Abia Hasan and Dr. Mehmet Ergezer from January to May 2026.',
+      'From January to May 2026, I studied how the choice of body-worn sensors affects speech recognition.',
     link: {
       label: 'View Experience',
       href: '#experience-1',

@@ -127,7 +127,7 @@ export const experience: ExperienceItem[] = [
     location: 'United States',
     duration: 'Jan 2026 - May 2026',
     description:
-      'With Abia Hasan and my adviser, Dr. Mehmet Ergezer, I developed a model for body-conducted speech enhancement. I evaluated all 31 nonempty subsets of five sensors. Adding a sensor increased word error rate in 74 of 225 comparisons on clean speech.',
+      'Working with my adviser, Dr. Mehmet Ergezer, I helped develop a model for body-conducted speech enhancement. I tested all 31 combinations of one to five sensors and found that adding a sensor increased word error rate in 74 of 225 comparisons on clean speech.',
     achievements: [
       'Designed and evaluated model architectures for challenging sensing environments',
       'Built training pipelines for speech and biosignal machine learning systems',
